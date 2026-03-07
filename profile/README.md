@@ -1,5 +1,7 @@
 # About Min-imize
 
+https://min-imize.github.io
+
 ## Our Mission
 
 Min-imize is built with a single goal: to provide developers with fast, secure, and offline-capable utilities without the bloat. 
